@@ -1,5 +1,7 @@
 # AChunkKV
 
+## [Adaptive ChunkKV: Input-Dependent Chunk Selection and Budgeting for KV Cache Eviction](https://accesson.kr/kjai/v.14/4/81/60630)
+
 Core code of **AChunkKV** and of the **Lookahead-SnapKV** baseline for KV-cache compression of Llama-3 models,
 with LongBench generation and scoring.
 
@@ -102,6 +104,24 @@ python eval_longbench.py --results_dir results/<run directory> --method laqtree 
 
 The driver sets `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` unless the variable is already set. The other
 options of the driver belong to research variants and are not supported in this release.
+
+
+## Citation
+
+```bibtex
+@article{achunkkv,
+  author  = {Kang, Haeyong},
+  title   = {Adaptive ChunkKV: Input-Dependent Chunk Selection and Budgeting for KV Cache Eviction},
+  journal = {Korean Journal of Artificial Intelligence},
+  year    = {2026},
+  volume  = {14},
+  number  = {4},
+  pages   = {81--92},
+  issn    = {2508-7894},
+  doi     = {10.24225/kjai.2026.14.4.81},
+  url     = {https://doi.org/10.24225/kjai.2026.14.4.81}
+}
+```
 
 ## License and acknowledgements
 
